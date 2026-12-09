@@ -3,7 +3,7 @@
 # 🧭 agent-sessions (`sess`)
 
 **One minimalist terminal UI to browse, search, and resume all your coding-agent sessions.**  
-_Extensible Ratatui launcher for Claude Code, Codex CLI, Antigravity CLI, and any custom agent._
+_Launcher for Claude Code, Codex CLI, Antigravity CLI, and custom agents._
 
 [![CI](https://img.shields.io/github/actions/workflow/status/jonathan-is-working/agent-sessions/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=CI)](https://github.com/jonathan-is-working/agent-sessions/actions/workflows/ci.yml)
 [![Rust](https://img.shields.io/badge/Rust-2021-orange?style=for-the-badge&logo=rust&logoColor=white)](https://www.rust-lang.org/)
@@ -28,7 +28,7 @@ _Extensible Ratatui launcher for Claude Code, Codex CLI, Antigravity CLI, and an
 ## 🖼️ Preview
 
 <div align="center">
-  <img src="assets/screenshots/tui-dark.png" alt="agent-sessions TUI — Tokyo Night dark theme" width="840" />
+  <img src="assets/screenshots/tui-dark.png" alt="agent-sessions TUI - Tokyo Night dark theme" width="840" />
   <br /><br />
   <table>
     <tr>
@@ -42,11 +42,11 @@ _Extensible Ratatui launcher for Claude Code, Codex CLI, Antigravity CLI, and an
 
 ## ✨ Features
 
-- **Unified session hub** — Aggregates recent sessions from Claude Code, Codex CLI, and Antigravity CLI in one place.
-- **Instant workspace resume** — Press `Enter` to switch into the session's original directory and `exec` the right CLI.
-- **Live search and filters** — Filter by provider tab, current directory, title, prompt, git branch, model, or session ID.
-- **Pluggable provider architecture** — Implement one Rust `Provider` trait or declare custom agents in `providers.toml`.
-- **9 built-in themes** — Press `T` for a live-preview palette switcher across dark and light themes.
+- **All agents in one list** - Browse recent sessions from Claude Code, Codex CLI, and Antigravity CLI together.
+- **One-key resume** - Press `Enter` to reopen a session directly in its original project folder.
+- **Fast search & filters** - Filter by agent tab, current folder, title, prompt, git branch, or model.
+- **Custom agents** - Plug in your own CLI agents with a simple config file, no recompile needed.
+- **9 dark & light themes** - Press `T` to preview and switch color themes live.
 
 ---
 
@@ -108,5 +108,5 @@ Issues and pull requests are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for
 Dual-licensed under [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your option.
 
 <div align="center">
-  <sub>Built with Rust and Ratatui.</sub>
+  <sub>Single terminal binary for Linux and macOS.</sub>
 </div>
