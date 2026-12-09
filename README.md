@@ -28,14 +28,7 @@ _Launcher for Claude Code, Codex CLI, Antigravity CLI, and custom agents._
 ## 🖼️ Preview
 
 <div align="center">
-  <img src="assets/screenshots/tui-dark.png" alt="agent-sessions TUI - Tokyo Night dark theme" width="840" />
-  <br /><br />
-  <table>
-    <tr>
-      <td align="center"><img src="assets/screenshots/tui-light.png" alt="Kansō Pearl light theme" width="410" /><br /><sub><b>Kansō Pearl (Light)</b></sub></td>
-      <td align="center"><img src="assets/screenshots/tui-themes.png" alt="Live theme picker" width="410" /><br /><sub><b>Live Theme Picker (T)</b></sub></td>
-    </tr>
-  </table>
+  <img src="assets/preview.png" alt="agent-sessions TUI - Tokyo Night theme" width="840" />
 </div>
 
 ---
