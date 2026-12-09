@@ -191,7 +191,7 @@ pub fn load_from_dir(claude_dir: &Path) -> Result<Vec<Session>> {
     }
 
     let mut items: Vec<(String, ClaudeAccum)> = map.into_iter().collect();
-    items.sort_by(|a, b| b.1.last_ts_ms.cmp(&a.1.last_ts_ms));
+    items.sort_by_key(|a| std::cmp::Reverse(a.1.last_ts_ms));
     items.truncate(200);
 
     let mut sessions = Vec::with_capacity(items.len());
