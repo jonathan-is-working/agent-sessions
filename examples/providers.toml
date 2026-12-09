@@ -1,0 +1,32 @@
+# Copy to ~/.config/sess/providers.toml to plug in extra providers without recompiling.
+# Available color slots: accent, concept, warn, ok, area, session
+
+# Example 1: Scan a directory of JSON session files
+[[providers]]
+id = "my-agent"
+label = "MyAgent"
+glyph = "◇"
+color = "area"
+kind = "json_dir"
+dir = "~/.local/state/my-agent/chats"
+id_field = "id"
+title_field = "title"
+cwd_field = "cwd"
+updated_at_field = "updated_at"
+# Optional dot-path or JSON pointer fields:
+# preview_field = "meta.last_prompt"
+# model_field = "model"
+# branch_field = "git_branch"
+resume = ["my-agent", "--resume", "{id}"]
+
+# Example 2: External script returning a JSON array of sessions
+# Expected keys: id, title, preview, cwd, updated_at (unix secs/ms or RFC3339),
+# status ("idle" | "running"), model, git_branch, source, step_count
+# [[providers]]
+# id = "custom-cli"
+# label = "Custom"
+# glyph = "▲"
+# color = "session"
+# kind = "command"
+# command = ["custom-cli-sessions", "--json"]
+# resume = ["custom-cli", "resume", "{id}"]
